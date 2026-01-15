@@ -1,0 +1,13 @@
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.idea/
+.vscode/
+
+# Build specific
+build/
+bin/
+*.apk
+*.log
